@@ -1,0 +1,1 @@
+npm install @azure/msal-browser @azure/msal-angular

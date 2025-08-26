@@ -1,0 +1,68 @@
+body , h1,h2,h3,ul,li{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+header{
+    background-color: #8f9892;
+    color: blue;
+    padding: 20px;
+}
+header h1{
+    margin: 0;
+}
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin-right: 20px;
+    
+    
+}
+nav ul li:hover{
+    color: #8f9892;
+}
+section {
+    padding: 20px;
+}
+footer{
+    background-color: blueviolet;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.hclass{
+    text-align: center;
+}
+.about{
+    text-align: center;
+    background-color: lightblue;
+    padding: 2%;
+}
+.about.abouth{
+    text-decoration: underline;
+}
+.Music{
+    text-align: center;
+    background-color: lightgreen;
+    padding: 3%;
+    margin-top: 1%;
+}
+.Video{
+    text-align: center;
+    background-color: lightsalmon;
+    padding: 3%;
+    margin-top: 1%; 
+}
+.Contact{
+     text-align: center;
+    background-color: lightgrey;
+    padding: 3%;
+    margin-top: 1%; 
+}

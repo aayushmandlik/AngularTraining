@@ -1,0 +1,73 @@
+<mat-toolbar color="primary">
+    <span class="header">Inventory Management System</span>
+    <span class="spacer"></span>
+    <button type="button" (click)="onLogout()">Logout</button>
+</mat-toolbar>
+
+<div class="container">
+    <mat-sidenav-container>
+        <mat-sidenav mode="side" opened class="sidenav">
+            <mat-nav-list>
+                <div class="user-info">
+                    <img src="assets/pp.jpg" alt="User Icon" class="user-icon" style="border-radius: 100%;">
+                    <h1>Welcome Admin</h1>
+                </div>
+                <mat-list-item [routerLink]="'/purchase-billing'">Purchase and Billing</mat-list-item>
+                <mat-list-item [routerLink]="'/customer-management'">Customer Management</mat-list-item>
+                <mat-list-item [routerLink]="'/item-management'">Products Management</mat-list-item>
+                <mat-list-item [routerLink]="'/notes'">Notes</mat-list-item>
+            </mat-nav-list>
+        </mat-sidenav>
+
+        <mat-sidenav-content>
+            <mat-tab-group>
+                <mat-tab label='DashBoard'>
+                    <div class="dashboard-content">
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Employees [100] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Customers [500] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Products [50] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Paid Orders [250] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Unpaid Orders [30] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Stocks [510] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Quantity [750] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Suppliers [80] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Backorders [50] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Sales [1909] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Revenue [Rs 1866550] </mat-card-content>
+                        </mat-card>
+                        <mat-card class="stat-content">
+                            <mat-card-content>Total Margin [Rs 150000] </mat-card-content>
+                        </mat-card>
+                    </div>
+                </mat-tab>
+                <mat-tab label='Sale Insight'>
+                    <img src="../assets/Insights.png" alt="" width="90%" style="margin-left: 60px;">
+                </mat-tab>
+                <mat-tab label='Current Stock'>
+                    <img src="../assets/reorder.png" alt="" width="90%" style="margin-left: 60px;">
+                </mat-tab>
+            </mat-tab-group>
+        </mat-sidenav-content>
+    </mat-sidenav-container>
+</div>

@@ -1,0 +1,36 @@
+<!-- <div>
+    <div>
+        <img [src]="imgUrl" alt="">
+    </div>
+    <div>
+        <div *ngFor="let tag of tags">
+            <p>{{tag}}</p>
+        </div>
+    </div>
+    <div>
+        {{button}}
+    </div>
+</div> -->
+<nav class="navbar navbar-default">
+        <div class="container-fluid">
+            <div class="navbar-header">
+               <a class ="navbar-brand" href="#"><img [src]="imgUrl" alt="No Pitcure" width="70px" class="img-circle"></a> 
+            </div>    
+         <!-- <ul class="nav navbar-nav" *ngFor="let tag of tags">
+               <li><a routerLink={{link}}>{{tag}}</a></li>
+         </ul> -->
+         <ul>
+            <li><a routerLink="/home">Home</a></li>
+            <li><a routerLink="/about">About</a></li>
+            <li><a routerLink="/contact">Contact</a></li>
+            <li><a routerLink="/products">Products</a></li>
+         </ul>
+         <div class="nav navbar-nav last">
+            <a routerLink="cart"><img src="../assets/cart.png" alt="" width="50px"></a>
+            <a routerLink="/signup"><button type="button" class="btn btn-primary">{{button}}</button></a>
+         </div>
+
+    </div>
+</nav>
+
+<router-outlet></router-outlet>

@@ -1,0 +1,21 @@
+body{
+    background-image: url("11552898-studio-shot-of-various-fruits.jpg");
+    background-size: cover;
+    height: 100%;
+}
+nav li a{
+    background-color: white;
+    padding: 10px;
+    position: relative;
+    top: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.about{
+    background-color: white;
+    text-align: center;
+    padding: 2%;
+    margin: 1%;
+    border-radius: 10px;
+    opacity: .8;
+}

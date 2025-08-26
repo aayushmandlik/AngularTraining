@@ -1,0 +1,100 @@
+<mat-toolbar color="primary">
+  <span class="heading">Product Management</span>
+  <span class="spacer"></span>
+  <div class="btn">
+    <button type="button" [routerLink]="'/dashboard'">DashBoard</button>
+    <button type="button" (click)="onLogout()">Logout</button>
+  </div>
+</mat-toolbar>
+
+<div class="container">
+  <form [formGroup]="itemForm" class="form-section">
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Product Type</mat-label>
+        <input matInput formControlName="itemType" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Date</mat-label>
+        <input matInput type="date" formControlName="date" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Product Id</mat-label>
+        <input matInput formControlName="id" disabled:true>
+      </mat-form-field>
+    </div>
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Company Brand</mat-label>
+        <input matInput formControlName="companyBrand" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Quantity</mat-label>
+        <input matInput type="number" formControlName="quantity" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Price</mat-label>
+        <input matInput type="number" formControlName="price" required>
+      </mat-form-field>
+    </div>
+    <div class="form-row">
+      <mat-form-field appearance="outline">
+        <mat-label>Supplier</mat-label>
+        <input matInput formControlName="supplier" required>
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Label</mat-label>
+        <input matInput formControlName="label">
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>Total Amount</mat-label>
+        <input matInput [value]="totalQuantity" disabled:true>
+      </mat-form-field>
+    </div>
+
+    <div class="button-row">
+      <button mat-raised-button color="primary" (click)="onAdd()">ADD</button>
+      <button mat-raised-button color="accent" (click)="onUpdate()" [disabled]="!selectedItem">UPDATE</button>
+      <button mat-raised-button color="warn" (click)="onDelete()" [disabled]="!selectedItem">DELETE</button>
+      <button mat-raised-button color="warn" (click)="onClear()">CLEAR</button>
+    </div>
+  </form>
+
+  <div class="table-section">
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+      <ng-container matColumnDef="date">
+        <th mat-header-cell *matHeaderCellDef>Date</th>
+        <td mat-cell *matCellDef="let row">{{ row.date }}</td>
+      </ng-container>
+      <ng-container matColumnDef="itemType">
+        <th mat-header-cell *matHeaderCellDef>Product Type</th>
+        <td mat-cell *matCellDef="let row">{{ row.itemType }}</td>
+      </ng-container>
+      <ng-container matColumnDef="id">
+        <th mat-header-cell *matHeaderCellDef>ID</th>
+        <td mat-cell *matCellDef="let row">{{ row.id }}</td>
+      </ng-container>
+      <ng-container matColumnDef="quantity">
+        <th mat-header-cell *matHeaderCellDef>Quantity</th>
+        <td mat-cell *matCellDef="let row">{{ row.quantity }}</td>
+      </ng-container>
+      <ng-container matColumnDef="price">
+        <th mat-header-cell *matHeaderCellDef>Price</th>
+        <td mat-cell *matCellDef="let row">{{ row.price }}</td>
+      </ng-container>
+      <ng-container matColumnDef="supplier">
+        <th mat-header-cell *matHeaderCellDef>Supplier</th>
+        <td mat-cell *matCellDef="let row">{{ row.supplier }}</td>
+      </ng-container>
+      <ng-container matColumnDef="label">
+        <th mat-header-cell *matHeaderCellDef>Label</th>
+        <td mat-cell *matCellDef="let row">{{ row.label }}</td>
+      </ng-container>
+
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns;" 
+          (click)="onRowSelect(row)" 
+          [class.selected-row]="selectedItem && selectedItem.id === row.id"></tr>
+    </table>
+  </div>
+</div>

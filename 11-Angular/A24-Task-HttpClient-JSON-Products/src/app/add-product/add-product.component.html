@@ -1,0 +1,23 @@
+<p>add-product works!</p>
+
+<form #details="ngForm" (ngSubmit)="add(details.value)">
+    <div>
+        <span>
+            Id
+        </span>
+        <input type="text" name="pid" ngModel />
+    </div>
+    <div>
+        <span>
+            Name
+        </span>
+        <input type="text" name="pname" ngModel />
+    </div>
+    <div>
+        <span>
+            Price
+        </span>
+        <input type="text" name="pprice" ngModel />
+    </div>
+    <input type="submit" value="Add Product">
+</form>

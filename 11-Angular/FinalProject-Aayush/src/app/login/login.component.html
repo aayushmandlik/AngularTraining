@@ -1,0 +1,50 @@
+<!-- <mat-card>
+    <h2>Login Admin</h2>
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()">
+        <mat-form-field class="full-width" appearance="fill">
+            <mat-label>Username</mat-label>
+            <input matInput formControlName="username">
+        </mat-form-field>
+        <mat-form-field class="full-width" appearance="fill">
+            <mat-label>Password</mat-label>
+            <input matInput type="password" formControlName="password">
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" type="submit">Login</button>
+    </form>
+</mat-card> -->
+
+<div class="login-container">
+  <mat-card class="login-card">
+    <mat-card-header class="head">
+      <mat-card-title>Admin Login</mat-card-title>
+      <mat-card-subtitle>Sign in to access the admin dashboard</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <form [formGroup]="loginForm" (ngSubmit)="onLogin()" class="login-form">
+        <mat-form-field class="full-width" appearance="outline">
+          <mat-label>Username</mat-label>
+          <input matInput formControlName="username" placeholder="Enter your username" autocomplete="username" required>
+          <mat-error *ngIf="loginForm.get('username')?.hasError('required')">
+            Username is required
+          </mat-error>
+        </mat-form-field>
+
+        <mat-form-field class="full-width" appearance="outline">
+          <mat-label>Password</mat-label>
+          <input matInput type="password" formControlName="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <mat-error *ngIf="loginForm.get('password')?.hasError('required')">
+            Password is required
+          </mat-error>
+        </mat-form-field>
+
+        <button mat-raised-button color="primary" type="submit" class="login-button" [disabled]="loginForm.invalid">
+          Login
+        </button>
+      </form>
+    </mat-card-content>
+    <mat-card-actions class="forgot-password">
+      <a mat-button color="accent" routerLink="/forgot-password">Forgot Password?</a>
+    </mat-card-actions>
+  </mat-card>
+</div>

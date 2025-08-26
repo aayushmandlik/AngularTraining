@@ -1,0 +1,7 @@
+[
+    {"id":1,"name":"Milk","price":30},
+    {"id":2,"name":"Bread","price":50},
+    {"id":3,"name":"Cheese","price":80},
+    {"id":4,"name":"Paneer","price":100},
+    {"id":5,"name":"Curd","price":40}
+]

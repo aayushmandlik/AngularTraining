@@ -1,0 +1,1 @@
+npm i @ngrx/store@16 @ngrx/effects@16 @ngrx/store-devtools@16

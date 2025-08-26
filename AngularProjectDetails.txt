@@ -1,0 +1,7 @@
+Mini Project Angular with Bootstrap
+Env: NodeJs,Angular,Bootstrap
+Tools:VS Code
+Angular Topics:
+	1.Components
+	2.DataBinding
+	3.Directives

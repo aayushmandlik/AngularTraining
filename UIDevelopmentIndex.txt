@@ -1,0 +1,54 @@
+								Angular Training Index
+
+Day-1: 19-06-2025
+	1.HTML:
+		HTML,head,title,body
+		h1,<a href>,input,div,form action
+		<br>,<table>,<span><ur><ul>
+		<img><p><hr><text area><button>
+		Task-1: Registration.html=>Login.html=>Success.html
+		Task-2:	HyperLink: LandingPage.html,Home.html,Contact.html,About.html
+
+	2.CSS:
+		<style>,.class,rgb colors,center,padding,margin,width,height
+		Task-3: HyperLink: LandingPage.html,Home.html,Contact.html,About.html
+
+	3.HTML5:
+		<number>,<date>,<week>,<month>,tel,email,<audio><video><nav><header><section><footer>
+		Task-4: Website Using HTML5 Tags
+
+	4.CSS3:
+		rgba colors,animations,box-shadow,media queries(@media screen)
+		Task-5: Final Website Design with HTML,CSS,HTML5,CSS3.
+
+Day-2: 20-06-2025:
+	5.Javascript :
+		a.let
+		b.var
+		c.const
+		Functions(),conditions
+		If,Switch
+		Loops:for,while,dowhile()
+		Arrays:getElementById
+		Events:onClick(),onSubmit(),onload()
+		Validation,Debugging
+		Exception Handling (try,catch,throw,finally)
+		Prompt,ParseInt,alert
+		Import script file,type of
+	6.ES6 JavaScript:
+		Arrow Functions
+		Classes,Constructors,Objects,Inheritance
+	7.Advanced JavaScript:
+		fetch(url),axios.get()
+		Promises, async await
+	8.JSON:
+		ArrayObjects(Key and value pairs)
+	9.NodeJs:
+		Modules: fs,htttp,own modules and import
+		FileWrite,FileRead,readFileSync
+		renameSync("muData.txt","myNewData.txt")
+		NodeJs with JSON
+		Create your own Server
+		Call our own Module
+		
+		

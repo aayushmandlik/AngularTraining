@@ -1,0 +1,92 @@
+<div class="container" style="background-image: url('assets/contact.jpeg');">
+      <div class="contact-form">
+        <h3 class="form-title mb-4">Sign Up for GroomEase</h3>
+        <form #signupForm="ngForm" (ngSubmit)="onSubmit(signupForm)">
+          <div class="mb-3">
+            <label for="name" class="form-label">Full Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="name"
+              name="name"
+              [(ngModel)]="model.name"
+              placeholder="John Doe"
+              required
+              #name="ngModel"
+              [class.is-invalid]="name.invalid && (name.dirty || name.touched)"
+            >
+            <div *ngIf="name.invalid && (name.dirty || name.touched)" class="invalid-feedback">
+              Full Name is required.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email Address</label>
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              name="email"
+              [(ngModel)]="model.email"
+              placeholder="you@example.com"
+              required
+              email
+              #email="ngModel"
+              [class.is-invalid]="email.invalid && (email.dirty || email.touched)"
+            >
+            <div *ngIf="email.invalid && (email.dirty || email.touched)" class="invalid-feedback">
+              Please enter a valid email address.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="phone" class="form-label">Phone Number (Optional)</label>
+            <input
+              type="tel"
+              class="form-control"
+              id="phone"
+              name="phone"
+              [(ngModel)]="model.phone"
+              placeholder="+91 9876543210"
+            >
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input
+              type="password"
+              class="form-control"
+              id="password"
+              name="password"
+              [(ngModel)]="model.password"
+              placeholder="Enter password"
+              required
+              minlength="6"
+              #password="ngModel"
+              [class.is-invalid]="password.invalid && (password.dirty || password.touched)"
+            >
+            <div *ngIf="password.invalid && (password.dirty || password.touched)" class="invalid-feedback">
+              Password must be at least 6 characters long.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="confirmPassword" class="form-label">Confirm Password</label>
+            <input
+              type="password"
+              class="form-control"
+              id="confirmPassword"
+              name="confirmPassword"
+              [(ngModel)]="model.confirmPassword"
+              placeholder="Confirm password"
+              required
+              #confirmPassword="ngModel"
+              [class.is-invalid]="(confirmPassword.invalid || model.password !== model.confirmPassword) && (confirmPassword.dirty || confirmPassword.touched)"
+            >
+            <div *ngIf="confirmPassword.invalid && (confirmPassword.dirty || confirmPassword.touched)" class="invalid-feedback">
+              Confirm Password is required.
+            </div>
+            <div *ngIf="model.password !== model.confirmPassword && confirmPassword.touched" class="invalid-feedback">
+              Passwords do not match.
+            </div>
+          </div>
+          <button type="submit" class="btn btn-brand w-100" [disabled]="signupForm.invalid">Sign Up</button>
+        </form>
+      </div>
+    </div>

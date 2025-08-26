@@ -1,0 +1,48 @@
+/* src/app/app.component.css */
+
+nav {
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+}
+
+nav a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #007bff;
+  padding: 5px 8px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #e2e6ea;
+}
+
+nav a.active {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+router-outlet {
+  display: block; /* Ensure router-outlet itself occupies space */
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background-color: #fdfdfd;
+}
+
+h2 {
+  color: #333;
+}
+
+p {
+  color: #666;
+}
+
+
+/*app.home.html  */
+
+/* src/app/home/home.component.css */

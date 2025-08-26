@@ -1,0 +1,107 @@
+.container {
+  padding: 16px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.button-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.search-section {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.search-section mat-form-field {
+  width: 200px; /* Fixed width for select */
+}
+
+.search-section input {
+  width: 300px; /* Fixed width for input */
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.table-section {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid black;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  border-right: 1px solid #ddd;
+}
+
+th {
+  background-color: #f5f5f5;
+  font-weight: 500;
+  color: #333;
+}
+
+td {
+  color: #555;
+}
+
+.mat-table .mat-row:hover {
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.selected-row {
+  background-color: #e3f2fd; /* Light blue for selected row */
+}
+mat-toolbar{
+    padding: 50px;
+}
+.heading{
+    font-size:xx-large;
+}
+button{
+    background-color: azure;
+    color: black;
+    font-size: large;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.spacer{
+    flex: 1 1 auto
+}
+.form-section{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+.btn{
+    display: flex;
+    gap: 10px;
+}

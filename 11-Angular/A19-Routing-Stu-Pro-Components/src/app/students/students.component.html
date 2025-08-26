@@ -1,0 +1,14 @@
+
+<h1>Student Information</h1>
+<table>
+    <tr>
+        <th>StudentId</th>
+        <th>Student Name</th>
+        <th>Student RollNo.</th>
+    </tr>
+    <tr *ngFor="let student of students">
+        <td>{{student.id}}</td>
+        <td>{{student.studentName}}</td>
+        <td>{{student.rollno}}</td>
+    </tr>
+</table>

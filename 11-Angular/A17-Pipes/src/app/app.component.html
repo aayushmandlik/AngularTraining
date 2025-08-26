@@ -1,0 +1,24 @@
+<div>
+  <h1>Date Pipes</h1>
+  Today's Date : {{presentDate}}
+  <br>
+  Short Date: {{presentDate | date: 'shortDate'}}
+  <br>
+  Date Format: <b>{{todayDate | date:'d/M/Y'}}</b>
+</div>
+
+<div style="width: 40%; float: left; border: solid 1px red;">
+  <h1>{{title | uppercase}}</h1>
+  <br>
+  <h1>{{company | lowercase}}</h1>
+  <br>
+  Formated Date: {{presentDate | date:'M/dd/yyyy'}}
+  <br>
+  Date With uppercase : {{presentDate | date: 'fullDate' | uppercase}}
+
+  <h1>Currency Pipes</h1>
+  {{6589.23 | currency: "USD"}} {{6589.23 | currency: "USD":true}}
+  <h1>Decimal Pipes</h1>
+  <b>{{454.78787815 | number: '3.4'}}</b>
+
+</div>

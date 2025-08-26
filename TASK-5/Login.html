@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="Login.css">
+        <title>
+            Login page
+        </title>
+        <script>
+             function loginValidation(){
+                var name=document.myform.Name.value;
+                var email = document.myform.Email.value;
+                var phone = document.myform.Phone.value;
+                var uname = document.myform.Uname.value;
+                var pass  = document.myform.Pass.value;
+
+                if(name==null || name==""){
+                    alert("Name Cannot be Blank");
+                    return false;
+                }
+                else if(email==null || email=="")
+                {
+                    alert("Email can't be Blank")
+                    return false;
+                }
+                else if(phone==null || phone==""){
+                    alert("Phone cannot be Blank")
+                    return false;
+                }
+                else if(uname == null || uname == ""){
+                    alert("UserName cant be blank");
+                    return false;
+                }
+              
+                else if(pass.length <6){
+                    alert("Password must be at least 6 characters long")
+                    return false;
+                }
+                
+              }
+      </script>
+    </head>
+    <h1>Login Page</h1>
+    <body>
+        <nav>
+            <li><a id="Home" href="Landing.html">Home</a></li>
+         </nav>
+         <form action="Landing.html">
+                <div class="Register">
+                    LOGIN HERE!
+                    <br><br>
+                    <input type="text" name="Uname" placeholder="User Name" class="in"><br><br>
+                    <input type="text" name="Pass" placeholder="Password" class="in"><br><br>
+                    <input type="submit" name="" id="submit">
+                </div>
+            </form>
+
+    </body>
+</html>

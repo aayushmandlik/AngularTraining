@@ -1,0 +1,32 @@
+{
+  "bankAccounts": [
+    {
+      "id": "1",
+      "holderName": "Ramesh Kumar",
+      "accountNumber": "ACC1001",
+      "balance": 75000,
+      "branch": "Chennai"
+    },
+    {
+      "id": "0ac4",
+      "holderName": " ramraj",
+      "accountNumber": "1234",
+      "balance": 4,
+      "branch": "HYD"
+    },
+    {
+      "id": "74dc",
+      "holderName": " ram",
+      "accountNumber": "1234",
+      "balance": 8888,
+      "branch": "HYD"
+    },
+    {
+      "id": "17c7",
+      "holderName": "aayush",
+      "accountNumber": "12345654",
+      "balance": 10000,
+      "branch": "Mum"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+					Typescript and Angular Index
+
+Typescript:
+1.let,var,const
+2.Number,strings,functions,any type
+3.Enum,while,for,switch
+4.Arrays,Tuples
+5.Class,Constructors,Inheritance
+6.Abstract Class
+7.Arrow function
+8.Static
+9.Packages
+
+Angular Index:
+1.NodeJs Installation
+2.Angular Installation
+	npm install -g @angular/cli@16	
+3.Creating Angular Project -> ng new myApp
+4.Change Directory -> cd myApp
+5.How start Angular Project -> ng serve
+6.By Default Angular port no. https://localhost:4200
+7.Default Component Files of Angular
+	app.component.ts
+	app.component.html
+	app.component.css
+	app.component.spec.ts
+	app.modules.ts
+8.@Component Decorators
+9.Angular flow from app.modules.ts (bootstrap: [AppComponent]) -> app.component.ts (class AppComponent) -> app.component.html and app.component.css
+10.Login Page and Registration Page
+11.Stuctural Directives
+12.Data Binding:
+	Interpolation
+	Property Binding
+	Event Binding
+	Two Way Data Binding
+13.Create Custom Components
+14.Angular Flow
+15.Bootstrap
+16.Angular with Bootstarp
+17.Difference Between AngularJs and Angular
+18.Pipes
+19.Routing
+20.Dependency Injection (DI) in Angular
+21.What is Service?
+22.HttpClient in Angular
+23.Json Server
+24.Angular Reactive Forms
+25.Angular Error Global HttpInterceptor
+26.Angular Material
+27.Angular v16 Standalone
+28.routelevel-lazyloading
+29.Templates-Binding-Workspace
+30.Reactive Forms
+31.Directives-Decorators
+32.NestedFormArrays
+33.A52-v16-Custom-Async-Validators
+34.SharedModules
+35.Standalone Interceptor
+36.RxJs Standalone
+37.MSAL-Microsoft Authentication Library
+38.MongoDB
+39.Angular with MongoDB
+
+
+
+
+Angular Concept Questions =>
+ -> What is Angular?
+ -> What is TypeScript? Explain about decorators in TypeScript
+ -> How do you set up Angular and create a new Angular project?
+ -> What is Component in Angular?
+ -> What is the @Component decorator in Angular?
+ -> Explain the Angular application flow starting from app.module.ts
+ -> Explain Angular End to End Flow from main.ts(implicit and explicit flow)
+ -> Explain about angular.json file ?
+ -> Explain about package.json file ?
+ -> What is default file structure of an angular project? Explain the purpose of key files
+ -> What are Angular Features?
+ -> What is Data Binding?
+ -> What is Interpolation in Angular?
+ -> What is Property Binding?
+ -> What is Event Binding?
+ -> What is Two Way Data Binding?
+ -> How do you integrated angular with bootstrap?
+ -> What is Pipes in angular?
+ -> What is Routing in angular?
+ -> How do we install routing and implemented that in angular?
+ -> How do we change port number in angular ?
+ -> What is Dependency Injection in angular?
+ -> What is service?
+ -> What is Injectable ?
+ -> What is Http Client in angular?
+ -> What is Subscribe ?
+ -> What is Observables ?
+ -> Difference between angular and angularJS
+ -> How do we Integrate with Angular Json Server
+ -> What is Angular-Reactive Forms
+ -> What is Error Handling in Angular
+ -> How do we handle Global-Error in Angular?
+ -> What is Angular HttpInterceptor?
+ -> What is Angular Material?
+ -> How do we install Material
+ -> What is Angular v16 Features?
+ -> How do we install angular version 16
+ -> Why Angular v16 is Standalone application?
+
+

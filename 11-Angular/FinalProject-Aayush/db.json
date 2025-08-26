@@ -1,0 +1,183 @@
+{
+  "purchases": [
+    {
+      "id": "1",
+      "customerName": "Chetan",
+      "customerId": 5,
+      "billNo": "41",
+      "productName": "T.V",
+      "price": 25000,
+      "quantity": 120,
+      "invoiceNo": "INV455",
+      "taxPercentage": 18,
+      "discountPercentage": 12
+    },
+    {
+      "id": "2",
+      "customerName": "Ayush",
+      "customerId": 12,
+      "billNo": "45",
+      "productName": "AC",
+      "price": 45000,
+      "quantity": 2,
+      "invoiceNo": "INV421",
+      "taxPercentage": 18,
+      "discountPercentage": 15
+    },
+    {
+      "id": "4",
+      "customerName": "Umesh",
+      "customerId": 37,
+      "billNo": "49",
+      "productName": "T.V",
+      "price": 25000,
+      "quantity": 15,
+      "invoiceNo": "INV421",
+      "taxPercentage": 18,
+      "discountPercentage": 10
+    },
+    {
+      "id": "6",
+      "customerName": "Soham",
+      "customerId": 51,
+      "billNo": "32",
+      "productName": "Refrigerator",
+      "price": 35000,
+      "quantity": 70,
+      "invoiceNo": "INV422",
+      "taxPercentage": 18,
+      "discountPercentage": 50
+    },
+    {
+      "id": "7",
+      "customerName": "anjali",
+      "customerId": 123,
+      "billNo": "456",
+      "productName": "Laptop",
+      "price": 50000,
+      "quantity": 80,
+      "invoiceNo": "INV729",
+      "taxPercentage": 18,
+      "discountPercentage": 5
+    },
+    {
+      "id": "8",
+      "customerName": "ankush",
+      "customerId": 411,
+      "billNo": "444",
+      "productName": "Phone",
+      "price": 23110,
+      "quantity": 240,
+      "invoiceNo": "INV1322",
+      "taxPercentage": 18,
+      "discountPercentage": 10
+    },
+    {
+      "id": "3",
+      "customerName": "Chhayenda",
+      "customerId": 28,
+      "billNo": "61",
+      "productName": "Phone",
+      "price": 25000,
+      "quantity": 80,
+      "invoiceNo": "INV410",
+      "taxPercentage": 18,
+      "discountPercentage": 10
+    }
+  ],
+  "customers": [
+    {
+      "customerId": "C01",
+      "date": "2025-07-03",
+      "firstName": "Aayush`",
+      "lastName": "Mandlik",
+      "phone": "8291416582",
+      "email": "aayush@gmail.com",
+      "id": "f4b9"
+    },
+    {
+      "customerId": "C02",
+      "date": "2025-07-03",
+      "firstName": "Harsh",
+      "lastName": "Chaudhari",
+      "phone": "958632145",
+      "email": "harsh@gmail.com",
+      "id": "d5fd"
+    },
+    {
+      "id": "93af",
+      "customerId": "C03",
+      "date": "2025-07-04",
+      "firstName": "Ankush",
+      "lastName": "Yamkar",
+      "phone": "8569349625",
+      "email": "ankush@gmail.com"
+    },
+    {
+      "id": "4369",
+      "customerId": "C04",
+      "date": "2025-07-04",
+      "firstName": "Umangi",
+      "lastName": "Gore",
+      "phone": "9568753621",
+      "email": "umangi@gmail.com"
+    },
+    {
+      "id": "9bce",
+      "customerId": "C12",
+      "date": "2025-07-04",
+      "firstName": "Amaan",
+      "lastName": "Rad",
+      "phone": "8291456987",
+      "email": "amaan@gmail.com"
+    }
+  ],
+  "items": [
+    {
+      "id": "9fc5",
+      "itemType": "Mouse",
+      "date": "2025-07-04",
+      "companyBrand": "Logitech",
+      "quantity": 20,
+      "price": 1000,
+      "supplier": "Gada Electronics",
+      "label": "Peripherals"
+    },
+    {
+      "id": "e166",
+      "itemType": "Monitor",
+      "date": "2025-07-04",
+      "companyBrand": "Samsung",
+      "quantity": 50,
+      "price": 5000,
+      "supplier": "JK Electronics",
+      "label": "Display"
+    },
+    {
+      "id": "88be",
+      "itemType": "Laptop",
+      "date": "2025-07-04",
+      "companyBrand": "Acer",
+      "quantity": 15,
+      "price": 50000,
+      "supplier": "Chroma",
+      "label": "Laptop"
+    }
+  ],
+  "notes": [
+    {
+      "id": "5cf6",
+      "name": "Aayush",
+      "date": "07/04/25",
+      "subject": "Order Pending",
+      "note": "JK Electronics order scheduled on 15/04/2025"
+    },
+    {
+      "name": "Aayush",
+      "date": "07/04/25",
+      "subject": "Payment pending",
+      "note": "Payment Pending from AR Electronics",
+      "id": "8430"
+    }
+  ]
+}

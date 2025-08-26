@@ -1,0 +1,98 @@
+body{
+    background-image: url(11552883-vegetable-hd-desktop-wallpaper-62231.jpg);
+    background-size: cover;
+    height: 100%;
+}
+.logo{
+    width: 50px;
+    margin-right: 10px;
+    align-items: center;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    background-color: #6f6666;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between; 
+    padding-right: 30%;
+    
+}
+nav ul{
+    display: flex;
+   
+}
+nav ul li{
+    display: flex;
+    list-style-type: none;
+    display: inline;
+    margin-right: 20px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    justify-content: center;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+    color:aquamarine;
+}
+marquee{
+    color: white;
+    font-size: larger;
+}
+.Heading{
+    color: white;
+    font-weight: 600;
+    font-size: x-large;
+    font-family: 'Times New Roman', Times, serif;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 5%;
+}
+.container{
+    border: 0px solid;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    border-radius: 10px;
+    padding: 3%;
+    text-align: center;
+    align-items: center;
+}
+button{
+    background-color: black;
+     margin-left: 11px; 
+     border-radius: 10px;
+    padding: 15px; width: 150px;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    text-decoration: none;
+}
+h3{
+    font-size: large;
+    font-weight: 700;
+}
+.box img:hover{
+    cursor: pointer;
+    width: 230px;
+    height: 230px;
+    transition: width 1s,height 1s;
+    
+}
+
+.box:hover{
+    box-shadow: 1px 1px 10px 4px rgb(4, 112, 236);
+
+}

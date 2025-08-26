@@ -1,0 +1,20 @@
+   <div class="container my-5">
+      <h1 class="text-center mb-4">Shopping Cart</h1>
+      <div class="cart-container" *ngIf="hasItemsInCart">
+        <div class="cart-content">
+          <div class="cart-item" *ngFor="let product of cart">
+            <ng-container *ngIf="product.quantity > 0">
+              <span>{{ product.productName }} (x{{ product.quantity }})</span>
+              <span>Rs.{{ product.productPrice * product.quantity }}</span>
+            </ng-container>
+          </div>
+          <div class="cart-total">
+            <strong>Total: Rs.{{ calculateTotal() }}</strong>
+          </div>
+        </div>
+      </div>
+      <div *ngIf="!hasItemsInCart" class="text-center">
+        <p>Your cart is empty.</p>
+        <a routerLink="/products" class="btn btn-primary">Continue Shopping</a>
+      </div>
+    </div>

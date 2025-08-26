@@ -1,0 +1,6 @@
+div{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 30px;
+    background-color: aqua;
+}

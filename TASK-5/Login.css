@@ -1,0 +1,42 @@
+body{
+    background-image: url("11552892-vegetables-organic-fruit-fresh-fruits.jpg");
+    background-size: cover;
+    height: 100%;
+}
+nav li a{
+    background-color: white;
+    padding: 10px;
+    position: relative;
+    top: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+.Register{
+    background-color: white;
+    border: 1px solid black;
+    text-align: center;
+    align-items: center;
+    opacity: .9;
+    width: 20%;
+    margin: auto;
+    padding: 5%;
+    border-radius: 20px;
+    margin-top: 5%;
+}
+.in{
+    width: 300px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+#submit{
+    background-color: rgb(117, 207, 117);
+    width: 200px;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+h1{
+    color: white;
+    text-align: center;
+}

@@ -1,0 +1,34 @@
+    <div class="container my-5 cont">
+      <h1 class="text-center mb-4">Product Categories</h1>
+      <div class="row mb-4">
+        <div class="col-md-4">
+          <select class="form-select" [(ngModel)]="selectedCategory" (change)="filterProducts()" style="margin-left: 110%;">
+            <option value="">All Categories</option>
+            <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
+          </select>
+        </div>
+      </div>
+      <div class="container-box">
+        <div class="card cardc" style="width: 25rem;" *ngFor="let product of filteredProducts">
+          <img [src]="product.productImage" class="card-img-top" alt="{{ product.productName }}">
+          <div class="card-body">
+            <h5 class="card-text">{{ product.productName }}</h5>
+          </div>
+          <div class="card-body">
+            <h5 class="card-text">Category: {{ product.productCategory }}</h5>
+          </div>
+          <div class="card-body cb">
+            <h4 class="card-text">Price: Rs.{{ product.productPrice }}</h4>
+            <h4 class="card-text">Rating: {{ product.rating }} ★</h4>
+          </div>
+          <div class="card-body quantity-controls">
+            <button type="button" (click)="decrementQuantity(product)" class="btn btn-secondary">-</button>
+            <span class="quantity">{{ product.quantity }}</span>
+            <button type="button" (click)="incrementQuantity(product)" class="btn btn-secondary">+</button>
+          </div>
+          <div class="card-body">
+            <button type="button" (click)="onClick(product)" class="btn btn-primary cart-btn">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>  

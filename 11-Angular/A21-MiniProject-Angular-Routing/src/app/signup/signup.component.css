@@ -1,0 +1,48 @@
+    .container {
+      background: #f8f9fa;
+      background-size: cover;
+      background-image: no-repeat;
+      background-position: 200px;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 5%;
+      border-radius: 20px;
+    }
+    .contact-form {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      padding: 30px;
+      margin-top: 50px;
+    }
+    .form-control {
+      border-radius: 10px;
+    }
+    .form-control:focus {
+      border-color: #5c5470;
+      box-shadow: 0 0 5px rgba(92, 84, 112, 0.5);
+      outline: none;
+    }
+    .form-control::placeholder {
+      color: #6c757d;
+    }
+    .btn-brand {
+      background-color: #5c5470;
+      color: white;
+      border-radius: 10px;
+      transition: background-color 0.3s ease;
+    }
+    .btn-brand:hover {
+      background-color: #443f5c;
+    }
+    .btn-brand:disabled {
+      background-color: #6c757d;
+      cursor: not-allowed;
+    }
+    .form-title {
+      font-weight: bold;
+      color: #5c5470;
+    }
+    .invalid-feedback {
+      font-size: 0.875rem;
+      color: #dc3545;
+    }

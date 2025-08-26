@@ -1,0 +1,4 @@
+<div class="form-group">
+    <input [(ngModel)]="search" type="search" placeholder="Search For Products" class="form-control">
+    <h3 *ngIf="search.length>0">Searching For: {{search}}</h3>
+</div>

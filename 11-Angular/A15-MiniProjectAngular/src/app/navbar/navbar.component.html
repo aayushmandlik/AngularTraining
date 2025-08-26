@@ -1,0 +1,27 @@
+<!-- <div>
+    <div>
+        <img [src]="imgUrl" alt="">
+    </div>
+    <div>
+        <div *ngFor="let tag of tags">
+            <p>{{tag}}</p>
+        </div>
+    </div>
+    <div>
+        {{button}}
+    </div>
+</div> -->
+<nav class="navbar navbar-default">
+        <div class="container-fluid">
+            <div class="navbar-header">
+               <a class ="navbar-brand" href="#"><img [src]="imgUrl" alt="No Pitcure" width="70px" class="img-circle"></a> 
+            </div>    
+         <ul class="nav navbar-nav" *ngFor="let tag of tags">
+               <li><a href="#">{{tag}}</a></li>
+         </ul>
+         <div class="nav navbar-nav">
+            <button type="button" class="btn btn-primary">{{button}}</button>
+         </div>
+
+    </div>
+</nav>

@@ -1,0 +1,95 @@
+    .container-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+    .cardc {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 1px solid black;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .cardc:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    }
+    .card-img-top {
+      height: 500px;
+      object-fit: cover;
+    }
+    .cb {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .quantity-controls {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      justify-content: center;
+    }
+    .quantity {
+      font-size: 1.2rem;
+      font-weight: bold;
+      min-width: 2rem;
+      text-align: center;
+    }
+    .btn-secondary {
+      width: 40px;
+      height: 40px;
+      font-size: 1.2rem;
+      transition: background-color 0.3s ease;
+    }
+    .btn-secondary:hover {
+      background-color: #5a6268;
+    }
+    .cart-btn {
+      width: 100%;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .cart-btn:hover {
+      background-color: #0056b3;
+      transform: scale(1.05);
+    }
+    .cart-btn::after {
+      content: '🛒';
+      position: absolute;
+      right: -20px;
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+    .cart-btn:hover::after {
+      right: 10px;
+      opacity: 1;
+    }
+    .box{
+        padding: 2%;
+        background-image: linear-gradient(to right, red , yellow);
+        margin: 50px;
+        border-radius: 20px;
+    }
+    input{
+    width: 100%;
+    margin:auto;
+    padding: 20px;
+    }
+    h3{
+        margin-left: 50px;
+        margin-top: 10px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+      max-width: 94%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .form-control{
+        border: 1px solid black;
+    }
+    .form-control::placeholder{
+        font-size: larger;
+    }
+    

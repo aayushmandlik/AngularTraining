@@ -1,0 +1,99 @@
+.box {
+    display: flex;
+    flex-direction: column;
+    /* background-color: aquamarine; */
+    padding: 10px;
+    margin: 50px;
+    border-radius: 10px;
+}
+
+.cart-container {
+    background-color: white;
+    border-radius: 10px;
+    margin: 20px 50px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cart-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.cart-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-total {
+    text-align: right;
+    padding: 10px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.empty-cart {
+    text-align: center;
+    color: #666;
+}
+
+.container-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+    background-image: url("https://st5.depositphotos.com/10614052/73975/i/450/depositphotos_739757136-stock-photo-composition-cosmetic-products-bath-sponge.jpg");
+    background-size: cover;
+    height: 100%;
+    padding: 50px;
+    /* margin: 50px; */
+    border-radius: 10px;
+}
+
+img:hover {
+    width: 500px;
+    transition: width 1s, height 1s;
+}
+
+.cardc {
+    align-items: center;
+    padding: 10px;
+}
+
+.cb {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.quantity-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity {
+    font-size: 1.2rem;
+    min-width: 30px;
+    text-align: center;
+}
+.ind{
+    display: flex;
+    justify-content: space-between;
+
+}
